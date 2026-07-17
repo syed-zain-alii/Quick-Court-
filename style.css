@@ -1,0 +1,748 @@
+/* =========================================
+   QUICKCOURT - COMPLETE CSS
+========================================= */
+
+:root {
+    --bg-primary: #0f0f0f;
+    --bg-secondary: #1a1a1a;
+    --bg-card: #222222;
+
+    --text-primary: #FFFFFF;
+    --text-secondary: #B0B0B0;
+    --text-muted: #666666;
+
+    --primary: #00E676;
+    --primary-dark: #00C853;
+
+    --secondary: #2979FF;
+
+    --border-color: #2e2e2e;
+
+    --danger: #FF5252;
+    --warning: #FFC107;
+
+    --shadow: 0 4px 20px rgba(0,0,0,0.4);
+    --shadow-hover: 0 8px 30px rgba(0,230,118,0.15);
+
+    --radius: 12px;
+    --transition: 0.3s ease;
+}
+
+/* =========================================
+   RESET
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BODY
+========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+/* =========================================
+   LINKS
+========================================= */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+a:hover { opacity: 0.8; }
+
+/* =========================================
+   AUTH PAGES (login, signup, admin-login)
+========================================= */
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: radial-gradient(ellipse at top, #1a2a1a 0%, var(--bg-primary) 60%);
+}
+
+main h2 {
+    color: var(--primary);
+    margin-bottom: 28px;
+    text-align: center;
+    font-size: 2rem;
+    letter-spacing: -0.5px;
+}
+
+/* =========================================
+   FORM CONTAINER
+========================================= */
+.container {
+    background-color: var(--bg-card);
+    padding: 36px 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    width: 100%;
+    max-width: 480px;
+    min-width: 320px;
+}
+
+/* =========================================
+   ADMIN LOGIN FORM (no .container class)
+========================================= */
+#adminLoginForm {
+    background-color: var(--bg-card);
+    padding: 36px 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#adminLoginForm h2 {
+    color: var(--primary);
+    margin-bottom: 24px;
+    font-size: 1.8rem;
+}
+
+#adminLoginForm label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 16px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+#adminLoginForm input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 1rem;
+    transition: var(--transition);
+    margin-bottom: 4px;
+}
+
+#adminLoginForm input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,230,118,0.12);
+}
+
+#adminLoginForm button[type="submit"] {
+    width: 100%;
+    margin-top: 24px;
+    padding: 13px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #000;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#adminLoginForm button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,230,118,0.3);
+}
+
+#adminLoginForm a {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+#adminError {
+    color: var(--danger);
+    font-size: 13px;
+    margin-top: 10px;
+    min-height: 18px;
+}
+
+/* =========================================
+   LABELS
+========================================= */
+.container label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 16px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+.container input {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.container input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,230,118,0.12);
+}
+
+.container input::placeholder { color: var(--text-muted); }
+
+/* =========================================
+   PARAGRAPH INSIDE CONTAINER
+========================================= */
+.container p {
+    margin-top: 20px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   ANIMATED LOGIN/SIGNUP BUTTON
+========================================= */
+.button {
+    --border_radius: 9999px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+    background: transparent;
+    border: none;
+    border-radius: var(--border_radius);
+    cursor: pointer;
+    overflow: hidden;
+    margin-top: 24px;
+}
+
+.button::before {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: #1a1a1a;
+    border-radius: var(--border_radius);
+    z-index: 1;
+}
+
+.button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #00E676, #2979FF, #00E676);
+    opacity: 0;
+    transition: 0.3s;
+    border-radius: var(--border_radius);
+    z-index: 0;
+}
+
+.button:hover::after { opacity: 1; }
+
+.button:hover { transform: translateY(-2px); }
+
+.dots_border {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--border_radius);
+    overflow: hidden;
+    z-index: 0;
+}
+
+.dots_border::before {
+    content: "";
+    position: absolute;
+    width: 250%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    top: 50%;
+    left: 50%;
+    transform-origin: center;
+    animation: rotateBorder 2s linear infinite;
+}
+
+.text_button {
+    position: relative;
+    z-index: 5;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+@keyframes rotateBorder {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+.error-message {
+    color: var(--danger);
+    font-size: 13px;
+    margin-top: 10px;
+    min-height: 18px;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+header {
+    width: 100%;
+    background-color: var(--bg-secondary);
+    padding: 16px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+header h2 {
+    color: var(--primary);
+    font-size: 1.4rem;
+    letter-spacing: -0.3px;
+}
+
+header div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+header a {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    transition: var(--transition);
+}
+
+header a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    opacity: 1;
+}
+
+header button {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--danger);
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+header button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   PAGE WRAPPER
+========================================= */
+.page-wrapper {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+/* =========================================
+   SECTIONS
+========================================= */
+section {
+    width: 92%;
+    max-width: 1100px;
+    margin: 24px auto;
+    background-color: var(--bg-card);
+    padding: 24px 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+section h3 {
+    color: var(--primary);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 1.1rem;
+    letter-spacing: 0.2px;
+}
+
+/* =========================================
+   USER INFO
+========================================= */
+.user-info p {
+    margin: 8px 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   SPORTS LIST
+========================================= */
+.sports ul { list-style: none; }
+
+.sports li {
+    background-color: var(--bg-secondary);
+    margin-bottom: 10px;
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    cursor: default;
+}
+
+.sports li:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateX(5px);
+}
+
+/* =========================================
+   COURTS GRID
+========================================= */
+.courts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* =========================================
+   COURT CARD
+========================================= */
+.court-card {
+    background-color: var(--bg-secondary);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.court-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-hover);
+}
+
+.court-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background-color: var(--bg-card);
+}
+
+.court-card h3 {
+    color: var(--primary);
+    margin: 14px 14px 4px;
+    font-size: 1rem;
+}
+
+.court-card p {
+    margin: 4px 14px;
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+}
+
+.court-card hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 10px 0;
+}
+
+.court-card button {
+    margin: 12px 14px 14px;
+    padding: 10px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #000;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.court-card button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,230,118,0.3);
+}
+
+.court-card button:disabled {
+    background: var(--border-color);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+/* =========================================
+   STATUS BADGE
+========================================= */
+.status-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-confirmed {
+    background: rgba(0,230,118,0.15);
+    color: var(--primary);
+}
+
+.status-cancelled {
+    background: rgba(255,82,82,0.15);
+    color: var(--danger);
+}
+
+.status-pending {
+    background: rgba(255,193,7,0.15);
+    color: var(--warning);
+}
+
+/* =========================================
+   BOOKING MODAL
+========================================= */
+#bookingModal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 999;
+    backdrop-filter: blur(4px);
+}
+
+#bookingModal > div {
+    background: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 28px 32px !important;
+    border-radius: var(--radius) !important;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+#bookingModal h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+#bookingModal label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+#bookingModal input[type="date"],
+#bookingModal input[type="time"] {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    transition: var(--transition);
+    color-scheme: dark;
+}
+
+#bookingModal input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,230,118,0.12);
+}
+
+#modalError {
+    color: var(--danger);
+    font-size: 13px;
+    min-height: 18px;
+    margin-top: 8px;
+}
+
+#confirmBookingBtn {
+    margin-top: 20px;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#confirmBookingBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,230,118,0.3);
+}
+
+#closeModalBtn {
+    margin-left: 10px;
+    padding: 11px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#closeModalBtn:hover {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+/* =========================================
+   ADMIN DASHBOARD FORM
+========================================= */
+#courtForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#courtForm input,
+#courtForm select {
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    transition: var(--transition);
+    width: 100%;
+}
+
+#courtForm input:focus,
+#courtForm select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0,230,118,0.12);
+}
+
+#courtForm select option { background-color: var(--bg-secondary); }
+
+#submitBtn {
+    padding: 12px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #000;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 4px;
+}
+
+#submitBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0,230,118,0.3);
+}
+
+/* =========================================
+   HR
+========================================= */
+hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 8px 0;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+.courts-grid p,
+section > p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    padding: 10px 0;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+@media (max-width: 768px) {
+    main h2 { font-size: 1.7rem; }
+    .container { padding: 24px; }
+    header { padding: 14px 18px; }
+    header h2 { font-size: 1.2rem; }
+    section { width: 95%; padding: 20px; }
+    .courts-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+@media (max-width: 480px) {
+    main { padding: 16px; }
+    main h2 { font-size: 1.5rem; }
+    .container { padding: 20px; min-width: unset; }
+    .container input { padding: 12px; }
+    header { flex-direction: column; gap: 10px; text-align: center; }
+    header div { flex-wrap: wrap; justify-content: center; }
+    section { width: 96%; padding: 16px; }
+    .courts-grid { grid-template-columns: 1fr; }
+    #bookingModal > div { margin: 40px 16px; padding: 22px !important; }
+    #adminLoginForm { position: static; transform: none; margin: 40px auto; }
+}
+
+/* =========================================
+   MOBILE SMALL
+========================================= */
+@media (max-width: 390px) {
+    main h2 { font-size: 1.3rem; }
+    .container { padding: 16px; }
+    header h2 { font-size: 1rem; }
+}

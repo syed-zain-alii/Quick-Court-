@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickCourt - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+
+    <h2>Welcome to QuickCourt</h2>
+
+    <form action="" id="loginForm">
+
+        <div class="container">
+
+            <label>Email:</label>
+
+            <input 
+                type="email"
+                id="email"
+                required
+                placeholder="Enter email"
+                autocomplete="email"
+            >
+
+            <label>Password:</label>
+
+            <input 
+                type="password"
+                id="password"
+                required
+                placeholder="Enter password"
+                autocomplete="current-password"
+            >
+
+            <button type="submit" class="button" id="login-btn">
+
+                <div class="dots_border"></div>
+
+                <span class="text_button">
+                    Login
+                </span>
+
+            </button>
+
+            <p>
+                Don't have an account?
+                <a href="signup.html">Signup</a>
+            </p>
+
+
+        </div>
+
+    </form>
+
+</main>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

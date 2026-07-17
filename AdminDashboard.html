@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Admin Dashboard</h2>
+    <button id="logoutBtn">Logout</button>
+</header>
+
+<!-- ADMIN INFO -->
+<section>
+    <h3>Welcome Admin</h3>
+    <p id="adminEmail">Loading...</p>
+</section>
+
+<!-- COURT FORM (ADD + UPDATE) -->
+<section>
+    <h3>Add / Update Court</h3>
+
+    <form id="courtForm">
+
+        <input type="text" id="court_name" placeholder="Court Name" required>
+
+        <input type="text" id="location" placeholder="Location" required>
+
+        <input type="number" id="price" placeholder="Price per hour" required>
+
+        <select id="status">
+            <option value="Available">Available</option>
+            <option value="Booked">Booked</option>
+        </select>
+
+        <select id="sport_id" required>
+            <option value="">Select Sport</option>
+            <option value="1">Cricket</option>
+            <option value="2">Football</option>
+            <option value="3">Padel</option>    
+        </select>
+
+        <!-- IMAGE UPLOAD -->
+        <input type="file" id="image" accept="image/*">
+
+        <input type="hidden" id="court_id"> 
+        <!-- 👆 for editing existing court -->
+
+        <!-- BOOKINGS LIST -->
+<section>
+    <h3>Bookings for My Courts</h3>
+
+    <div id="adminBookingsContainer" class="courts-grid">
+        <p>Loading bookings...</p>
+    </div>
+</section>
+
+        <button type="submit" id="submitBtn">Save Court</button>
+
+    </form>
+</section>
+
+<!-- COURTS LIST -->
+<section>
+    <h3>All Courts</h3>
+
+    <div id="courtsContainer" class="courts-grid">
+        <!-- dynamic courts here -->
+    </div>
+</section>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>
